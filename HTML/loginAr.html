@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تسجيل الدخول</title>
+
+  <!-- ربط ملف التنسيقات الخارجي -->
+  <link rel="stylesheet" href="../CSS/style.css" />
+
+  <!-- مكتبة الأيقونات Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- رأس الصفحة: يحتوي على اسم الموقع، زر تبديل الوضع، وتغيير اللغة -->
+  <header>
+        <h1>[موقعي]</h1>
+
+        <!-- زر لتبديل الوضع الداكن والفاتح -->
+        <button id="btn">`<i class="fas fa-sun"></i>`</button>
+
+        <!-- رابط للتبديل إلى النسخة الإنجليزية -->
+        <a href="login.html" id="switch">en</a>
+  </header>
+
+  <!-- نموذج تسجيل الدخول -->
+  <div class="login">
+    <form action="">
+      <h2>تسجيل الدخول</h2>
+
+      <!-- حقل البريد الإلكتروني مع أيقونة -->
+      <div class="input-box">
+        <input type="email" placeholder="البريد الإلكتروني" required>
+        <i class="fas fa-envelope"></i>
+      </div>
+
+      <!-- حقل كلمة المرور مع أيقونة -->
+      <div class="input-box">
+        <input type="password" placeholder="كلمة المرور" required>
+        <i class="fas fa-lock"></i>
+      </div>
+
+      <!-- خيار "تذكرني" ورابط استعادة كلمة المرور -->
+      <div class="rem-forgot">
+        <label><input type="checkbox"> تذكرني</label>
+        <a href="#">نسيت كلمة المرور؟</a>
+      </div>
+
+      <!-- زر الدخول -->
+      <button class="btn">دخول</button>
+
+      <!-- رابط لإنشاء حساب جديد -->
+      <div class="new-acc">
+        <p>ليس لديك حساب؟ <a href="registerAr.html">إنشاء حساب</a></p>
+      </div>
+    </form>
+  </div>
+
+  <!-- ربط ملف الجافا سكريبت الخاص بتبديل الوضع -->
+  <script src="../JS/learn.js"></script>
+</body>
+</html>

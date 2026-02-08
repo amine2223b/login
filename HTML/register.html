@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="../CSS/style.css">
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Page header with site name, dark/light toggle, and language switch -->
+    <header>
+        <h1>[my web]</h1>
+
+        <!-- Button to toggle dark/light mode -->
+        <button id="btn">`<i class="fas fa-sun"></i>`</button>
+
+        <!-- Link to switch to Arabic version -->
+        <a href="registerAr.html" id="switch">ar</a>
+    </header>
+
+    <!-- Main registration form section -->
+    <div class="login">
+        <h2>Create Account</h2>
+        <form action="" method="get">
+
+            <!-- Username input field with icon -->
+            <div class="input-box">
+                <input type="text" placeholder="Username" required autofocus>
+                <i class="fas fa-user"></i>
+            </div>
+
+            <!-- Email input field with icon -->
+            <div class="input-box">
+                <input type="email" placeholder="Email" required>
+                <i class="fas fa-envelope"></i>
+            </div>
+
+            <!-- Password input field with icon -->
+            <div class="input-box">
+                <input type="password" placeholder="Password" required>
+                <i class="fas fa-lock"></i>
+            </div>
+
+            <!-- Confirm password field with icon -->
+            <div class="input-box">
+                <input type="password" placeholder="Confirm Password" required>
+                <i class="fas fa-check-circle"></i>
+            </div>
+
+            <!-- Checkbox to agree to terms -->
+            <div class="rem-forgot">
+                <label><input type="checkbox" class="check" required> I agree to the terms</label>
+            </div>
+
+            <!-- Register button -->
+            <button type="submit" class="btn">Register</button>
+
+            <!-- Link to login page if already registered -->
+            <div class="new-acc">
+                <p>Already have an account? <a href="login.html">Login</a></p>
+            </div>
+        </form>
+    </div>
+
+    <!-- Link to JavaScript file for theme/language handling -->
+    <script src="../JS/learn.js"></script>
+</body>
+</html>

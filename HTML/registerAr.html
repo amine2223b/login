@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء حساب</title>
+
+    <!-- ربط ملف التنسيقات الخارجي -->
+    <link rel="stylesheet" href="../CSS/style.css">
+
+    <!-- استيراد أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- رأس الصفحة يحتوي على اسم الموقع وأزرار التبديل -->
+    <header>
+        <h1>[موقعي]</h1>
+
+        <!-- زر لتغيير الوضع الداكن/الفاتح -->
+        <button id="btn">`<i class="fas fa-sun"></i>`</button>
+
+        <!-- زر لتبديل اللغة إلى الإنجليزية -->
+        <a href="register.html" id="switch">en</a>
+    </header>
+
+    <!-- نموذج إنشاء الحساب -->
+    <div class="login">
+        <h2>إنشاء حساب</h2>
+        <form action="" method="get">
+
+            <!-- حقل اسم المستخدم مع أيقونة -->
+            <div class="input-box">
+                <input type="text" placeholder="اسم المستخدم" required autofocus>
+                <i class="fas fa-user"></i>
+            </div>
+
+            <!-- حقل البريد الإلكتروني مع أيقونة -->
+            <div class="input-box">
+                <input type="email" placeholder="البريد الإلكتروني" required>
+                <i class="fas fa-envelope"></i>
+            </div>
+
+            <!-- حقل كلمة المرور مع أيقونة -->
+            <div class="input-box">
+                <input type="password" placeholder="كلمة المرور" required>
+                <i class="fas fa-lock"></i>
+            </div>
+
+            <!-- حقل تأكيد كلمة المرور مع أيقونة -->
+            <div class="input-box">
+                <input type="password" placeholder="تأكيد كلمة المرور" required>
+                <i class="fas fa-check-circle"></i>
+            </div>
+
+            <!-- مربع اختيار للموافقة على الشروط -->
+            <div class="rem-forgot">
+                <label><input type="checkbox" class="check" required> أوافق على الشروط</label>
+            </div>
+
+            <!-- زر التسجيل -->
+            <button type="submit" class="btn">تسجيل</button>
+
+            <!-- رابط لتسجيل الدخول في حال وجود حساب سابق -->
+            <div class="new-acc">
+                <p>لديك حساب بالفعل؟ <a href="loginAr.html">تسجيل الدخول</a></p>
+            </div>
+        </form>
+    </div>
+
+    <!-- ملف جافا سكريبت الذي يحتوي على وظائف التبديل وغيرها -->
+    <script src="../JS/learn.js"></script>
+</body>
+</html>

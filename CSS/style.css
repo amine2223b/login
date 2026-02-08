@@ -1,0 +1,321 @@
+/* Reset margins, paddings, and set box-sizing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Basic body settings */
+body {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  min-height: 100vh;
+  background-color: #0d0221; /* Dark background */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Header section */
+header {
+  width: 100%;
+  padding: 20px 30px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: transparent;
+  z-index: 10;
+}
+
+/* Header title */
+header h1 {
+  font-size: 28px;
+  color: #00f2ff;
+  cursor: pointer;
+}
+
+/* Light/Dark mode toggle button */
+#btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  height: 30px;
+  width: 35px;
+  border: none;
+  border-radius: 10px;
+  background-color: #00f2ff;
+  color: #0d0221;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover effect for the theme toggle button */
+#btn:hover {
+  background-color: #ff00cc;
+  color: #fff;
+}
+
+/* Language switch button */
+#switch {
+  position: absolute;
+  top: 20px;
+  right: 70px;
+  height: 30px;
+  width: 35px;
+  border-radius: 10px;
+  background-color: #00f2ff;
+  color: #0d0221;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+  transition: 0.3s;
+}
+
+#switch:hover {
+  background-color: #ff00cc;
+  color: #fff;
+}
+
+/* Login form container */
+.login {
+  width: 100%;
+  max-width: 420px;
+  background-color: #1a1a2e;
+  color: #ffffff;
+  border-radius: 15px;
+  padding: 30px 40px;
+  box-shadow: 0 0 25px #00f2ff88;
+}
+
+/* Login form title */
+.login h2 {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #00f2ff;
+}
+
+/* Input field container */
+.input-box {
+  text-align: center;
+  position: relative;
+}
+
+/* Text input fields */
+.input-box input {
+  width: 100%;
+  height: 40px;
+  border: 2px solid #00f2ff88;
+  outline: none;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  padding-left: 10px;
+  color: #fff;
+  font-weight: 500;
+  background-color: #0f0f1e;
+  transition: border 0.3s;
+}
+
+/* Focus effect on input */
+.input-box input:focus {
+  border: 2px solid #ff00cc;
+}
+
+/* Input icons */
+.input-box .fas {
+  position: absolute;
+  top: 12px;
+  right: 13px;
+}
+
+/* Remember me / Forgot password section */
+.rem-forgot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  margin-bottom: 20px;
+  padding: 0 5px;
+}
+
+.rem-forgot label {
+  font-weight: 600;
+  color: #aaa;
+}
+
+/* Custom checkbox styling */
+.rem-forgot label .check {
+  margin-right: 5px;
+  accent-color: #00f2ff;
+}
+
+/* Forgot password link */
+.rem-forgot a {
+  color: #00f2ff;
+  text-decoration: none;
+}
+
+.rem-forgot a:hover {
+  color: #ff00cc;
+}
+
+/* Submit button */
+.btn {
+  width: 100%;
+  height: 40px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 40px;
+  cursor: pointer;
+  background-color: #00f2ff;
+  color: #0d0221;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #ff00cc;
+  color: #fff;
+}
+
+/* New account or login redirect section */
+.new-acc {
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.new-acc p {
+  font-size: 14px;
+  font-weight: 600;
+  color: #aaa;
+}
+
+.new-acc a {
+  text-decoration: none;
+  color: #00f2ff;
+}
+
+.new-acc a:hover {
+  color: #ff00cc;
+}
+
+/* Light mode styles (when .light-mode is applied to body) */
+body.light-mode {
+  background-color: #f4f7fb;
+  color: #222;
+}
+
+body.light-mode header h1 {
+  color: #005f8f;
+}
+
+body.light-mode .login {
+  background-color: #ffffff;
+  color: #000;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.1);
+}
+
+body.light-mode .login h2 {
+  color: #005f8f;
+}
+
+body.light-mode .input-box input {
+  background-color: #f9f9f9;
+  color: #222;
+  border: 2px solid #ccddee;
+}
+
+body.light-mode .input-box input:focus {
+  border: 2px solid #0077cc;
+}
+
+body.light-mode .input-box .fas {
+  color: #0077cc;
+}
+
+body.light-mode .rem-forgot label {
+  color: #444;
+}
+
+body.light-mode .rem-forgot a,
+body.light-mode .new-acc a {
+  color: #0077cc;
+}
+
+body.light-mode .rem-forgot a:hover,
+body.light-mode .new-acc a:hover {
+  color: #ff3399;
+}
+
+body.light-mode #btn {
+  background-color: #0077cc;
+  color: #fff;
+}
+
+body.light-mode #btn:hover {
+  background-color: #ff00cc;
+  color: #fff;
+}
+
+body.light-mode #switch {
+  background-color: #0077cc;
+  color: #fff;
+}
+
+body.light-mode #switch:hover {
+  background-color: #ff00cc;
+  color: #fff;
+}
+
+body.light-mode .btn {
+  background-color: #0077cc;
+  color: #fff;
+}
+
+body.light-mode .btn:hover {
+  background-color: #ff3399;
+  color: #fff;
+}
+
+body.light-mode .new-acc p {
+  color: #555;
+}
+
+/* Responsive styles for tablets */
+@media (max-width: 768px) {
+  .login {
+    padding: 20px;
+  }
+
+  .login h2 {
+    font-size: 26px;
+  }
+
+}
+
+/* Responsive styles for small phones */
+@media (max-width: 480px) {
+  .rem-forgot {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+
+  .login h2 {
+    font-size: 22px;
+  }
+
+  .btn {
+    font-size: 14px;
+  }
+}

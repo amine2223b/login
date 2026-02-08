@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+
+    <!-- Main CSS file -->
+    <link rel="stylesheet" href="../CSS/style.css">
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header with website title, theme toggle, and language switch -->
+    <header>
+        <h1>[my web]</h1>
+
+        <!-- Theme toggle button (dark/light mode) -->
+        <button id="btn"><i class="fas fa-sun"></i></button>
+
+        <!-- Language switch (English to Arabic) -->
+        <a href="loginAr.html" id="switch">ar</a>
+    </header>
+
+    <!-- Login form container -->
+    <div class="login">
+        <form action="login.html" method="get">
+            <h2>login</h2>
+
+            <!-- Email input -->
+            <div class="input-box">
+                <input type="email" placeholder="enter your email" required autofocus>
+                <i class="fas fa-envelope"></i>
+            </div>
+
+            <!-- Password input -->
+            <div class="input-box">
+                <input type="password" placeholder="enter your password" required>
+                <i class="fas fa-lock"></i>
+            </div>
+
+            <!-- Remember me checkbox and forgot password link -->
+            <div class="rem-forgot">
+                <label><input type="checkbox" class="check">remember me</label>
+                <a href="#">forgot the password?</a>
+            </div>
+
+            <!-- Submit button -->
+            <button class="btn" type="submit">login</button>
+
+            <!-- Link to register page -->
+            <div class="new-acc">
+                <p>Don't have an account? <a href="register.html">create a new account</a></p>
+            </div>
+        </form>
+    </div>
+
+    <!-- JavaScript file for theme switching -->
+    <script src="../JS/learn.js"></script>
+</body>
+</html>
